@@ -1,6 +1,6 @@
 # Car Rental Management System
 
-A simple car rental management system developed in C.
+A car rental management system developed in C.
 
 ## Features
 
